@@ -1,6 +1,6 @@
 # christmas-apple
 
-An apple printed with Python, turned into a web page for Christmas Eve.
+An apple and stars printed with Python, turned into a web page for Christmas Eve.
 
 Live page: https://yanghuahaoyu.github.io/christmas-apple/
 
